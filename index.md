@@ -19,9 +19,9 @@ I am a research fellow (postdoc) at the National University of Singapore, workin
 </ul>
 
 
-### Preprints （* indicates equal contribution）
+### Preprints （* indicates equal contribution，# indicates corresponding author）
 - [*LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees.*](http://arxiv.org/abs/2611.34275)\
-  Hongwei Xu, Jingyi Liu, Vincent Y. F. Tan, Zai Yang, **Yulian Wu**
+  Hongwei Xu, Jingyi Liu, Vincent Y. F. Tan, Zai Yang, **Yulian Wu**<sup>\#</sup>
   
 - [*Offline and Online KL-Regularized RLHF under Differential Privacy*.](https://arxiv.org/abs/2510.13512)\
   **Yulian Wu**, Rushil Thareja, Praneeth Vepakomma and Francesco Orabona.\
