@@ -14,7 +14,7 @@ I am a research fellow (postdoc) at the National University of Singapore, workin
 <ul>
   <li><strong>Trustworthy Machine Learning:</strong> Differential Privacy, Robustness, Heavy-tail</li>
   <li><strong>Interactive Decision-Making:</strong> Bandits, Reinforcement Learning</li>
-  <li><strong>AI Alignment:</strong> Reinforcement Learning with Human Feedback, Reasoning</li>
+  <li><strong>LLM:</strong> Reinforcement Learning with Human Feedback, Reasoning, Diffusion Language Model</li>
 	<li><strong>Quantum Machine Learning</strong> Quantum Reinforcement Learning， Quantum Optimization</li> 
   <li><strong>AI for Science:</strong> Trustworthy Bioinformatics, AI for Astronomy</li>
 </ul>
