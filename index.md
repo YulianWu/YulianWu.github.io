@@ -22,7 +22,7 @@ I am a research fellow (postdoc) at the National University of Singapore, workin
 ### Preprints （* indicates equal contribution，# indicates corresponding author）
 - [*AstroWM: Recursive World Modeling for Astronomical Transient Forecasting.*](https://arxiv.org/abs/2612.24370)\
   Jingyi Liu, Ge-Peng Ji, **Yulian Wu**, Chong-Chong He, Salman Khan, Fahad Shahbaz Khan, Rao Muhammad Anwer\
-  [Project page]([recursci.com/astrowm](https://www.recursci.com/astrowm/))
+  [Project page](https://www.recursci.com/astrowm/)
   
 - [*LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees.*](http://arxiv.org/abs/2611.34275)\
   Hongwei Xu, Jingyi Liu, Vincent Y. F. Tan, Zai Yang, **Yulian Wu**<sup>\#</sup>
