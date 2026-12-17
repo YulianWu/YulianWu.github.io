@@ -40,11 +40,11 @@ I am a research fellow (postdoc) at the National University of Singapore, workin
 
 ### Publications （* indicates equal contribution, # indicates corresponding author）[[Google Scholar]](https://scholar.google.com/citations?user=10E7OtIAAAAJ&hl=en)[[DBLP]](https://dblp.org/pid/182/8539.html)[[ORCID]](https://orcid.org/0000-0002-7187-2856)
 -	Quantum Heavy-Tailed Bandits: Lower Bounds and Improved Dimension Dependence\
-	Yulian Wu, Vincent Y. F. Tan, Xuchuang Wang.\
+	**Yulian Wu**, Vincent Y. F. Tan, Xuchuang Wang.\
   ICLR 2027
 
 - Best-of-Both-Worlds Bandits under Global Differential Privacy.\
-  Keqin Chen, Yulian Wu, Canzhe Zhao, Vincent Y. F. Tan.\
+  Keqin Chen, **Yulian Wu**, Canzhe Zhao, Vincent Y. F. Tan.\
   ICLR2027
   
 - [*Asymptotically Optimal Best Arm Identification with Fixed-Budget under Differential Privacy*.](https://arxiv.org/abs/2610.04600)\
