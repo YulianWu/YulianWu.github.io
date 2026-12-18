@@ -45,7 +45,7 @@ I am a research fellow (postdoc) at the National University of Singapore, workin
   ICLR 2027
 
 - [*Best-of-Both-Worlds Bandits under Global Differential Privacy.*](https://openreview.net/forum?id=TC0a1LlZXH)\
-  Keqin Chen, **Yulian Wu**, Canzhe Zhao, Vincent Y. F. Tan.\
+  Keqin Chen, **Yulian Wu**<sup>\#</sup> , Canzhe Zhao, Vincent Y. F. Tan.\
   ICLR2027
   
 - [*Asymptotically Optimal Best Arm Identification with Fixed-Budget under Differential Privacy*.](https://arxiv.org/abs/2610.04600)\
